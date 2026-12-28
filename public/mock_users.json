@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1042,
+    "name": "Marcus Thorne",
+    "role": "Senior Moderator",
+    "status": "active"
+  },
+  {
+    "id": 1043,
+    "name": "Aisha Rahman",
+    "role": "Moderator",
+    "status": "offline"
+  },
+  {
+    "id": 1044,
+    "name": "Liam Gallagher",
+    "role": "Admin",
+    "status": "active"
+  },
+  {
+    "id": 1045,
+    "name": "Sophia Chen",
+    "role": "Moderator",
+    "status": "active"
+  },
+  {
+    "id": 1046,
+    "name": "Mateo Vargas",
+    "role": "Admin",
+    "status": "offline"
+  },
+  {
+    "id": 1047,
+    "name": "Zoe Ndlovu",
+    "role": "Moderator",
+    "status": "active"
+  }
+]
